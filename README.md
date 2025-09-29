@@ -1,2 +1,2 @@
 # AkinatorBSTProject
-A demonstration of binary tree traversal through the implementation of a basic Akinator-style game that can learn as you play.
+A demonstration of binary tree traversal through the implementation of a basic Akinator-style game that can learn as you play. The basic structure of this code reads a file to import a binary search tree that contains traits and characters. When the demo class is played, the code will traverse the tree until it reaches a "guess" to make for a character. If it is not the character that the user is thinking of, the program will take data from the user to build onto the tree. When the program ends, it updates the text file with new data, so that the game will remember the user's new character the next time around.
